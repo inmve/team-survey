@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="60" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14"><rect width="100%" height="100%" fill="#ffffff"/><text x="12" y="35" fill="#57606a">0 of 12 people have answered. Results open on 2026-12-01, or earlier once all 12 have answered.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="534" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="10" y="9" width="10" height="10" fill="#d0d7de"/><text x="25" y="18" fill="#57606a" font-size="11">Never heard of it</text>
+<rect x="154.8" y="9" width="10" height="10" fill="#8c959f"/><text x="169.8" y="18" fill="#57606a" font-size="11">Heard of it, not interested</text>
+<rect x="363.6" y="9" width="10" height="10" fill="#54aeff"/><text x="378.6" y="18" fill="#57606a" font-size="11">Heard of it, want to try</text>
+<rect x="553.2" y="9" width="10" height="10" fill="#ff8182"/><text x="568.2" y="18" fill="#57606a" font-size="11">Tried it, would not use again</text>
+<rect x="10" y="27" width="10" height="10" fill="#2da44e"/><text x="25" y="36" fill="#57606a" font-size="11">Use it, will keep using</text>
+<text x="320" y="69" text-anchor="end" fill="#24292f">Ask to plan first</text>
+<text x="758" y="69" fill="#57606a">0</text>
+<text x="320" y="95" text-anchor="end" fill="#24292f">Write detailed specs</text>
+<text x="758" y="95" fill="#57606a">0</text>
+<text x="320" y="121" text-anchor="end" fill="#24292f">Build a prototype first</text>
+<text x="758" y="121" fill="#57606a">0</text>
+<text x="320" y="147" text-anchor="end" fill="#24292f">Show screenshots</text>
+<text x="758" y="147" fill="#57606a">0</text>
+<text x="320" y="173" text-anchor="end" fill="#24292f">Set up memory files</text>
+<text x="758" y="173" fill="#57606a">0</text>
+<text x="320" y="199" text-anchor="end" fill="#24292f">Create rollback points while coding</text>
+<text x="758" y="199" fill="#57606a">0</text>
+<text x="320" y="225" text-anchor="end" fill="#24292f">Write tests first</text>
+<text x="758" y="225" fill="#57606a">0</text>
+<text x="320" y="251" text-anchor="end" fill="#24292f">Let it test and fix itself</text>
+<text x="758" y="251" fill="#57606a">0</text>
+<text x="320" y="277" text-anchor="end" fill="#24292f">Actually read the code</text>
+<text x="758" y="277" fill="#57606a">0</text>
+<text x="320" y="303" text-anchor="end" fill="#24292f">One agent writes, another reviews</text>
+<text x="758" y="303" fill="#57606a">0</text>
+<text x="320" y="329" text-anchor="end" fill="#24292f">Run multiple agents in parallel</text>
+<text x="758" y="329" fill="#57606a">0</text>
+<text x="320" y="355" text-anchor="end" fill="#24292f">One git worktree per agent</text>
+<text x="758" y="355" fill="#57606a">0</text>
+<text x="320" y="381" text-anchor="end" fill="#24292f">Clear context between tasks</text>
+<text x="758" y="381" fill="#57606a">0</text>
+<text x="320" y="407" text-anchor="end" fill="#24292f">Run without permission prompts for easy tasks</text>
+<text x="758" y="407" fill="#57606a">0</text>
+<text x="320" y="433" text-anchor="end" fill="#24292f">Let the agent work while you do other things</text>
+<text x="758" y="433" fill="#57606a">0</text>
+<text x="320" y="459" text-anchor="end" fill="#24292f">Choose the model and reasoning level per task</text>
+<text x="758" y="459" fill="#57606a">0</text>
+<text x="320" y="485" text-anchor="end" fill="#24292f">Vibe coding</text>
+<text x="758" y="485" fill="#57606a">0</text>
+<text x="320" y="511" text-anchor="end" fill="#24292f">Turn every agent mistake into a rule</text>
+<text x="758" y="511" fill="#57606a">0</text>
+</svg>
