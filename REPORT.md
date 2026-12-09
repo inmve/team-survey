@@ -1,6 +1,6 @@
 # State of Agentic Practices: team survey
 
-Report of 2026-12-08 · 0 people answered · survey version 1.
+Report of 2026-12-09 · 0 people answered · survey version 1.
 Answers are visible to everyone with access to this repository; this report only sums them up.
 
 ![All answers per practice](report/answers.svg)
